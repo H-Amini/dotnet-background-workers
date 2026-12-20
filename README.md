@@ -9,7 +9,7 @@ A small ASP.NET Core (.NET 10) demo that compares two common background-job appr
 
 The sample records report completion in memory so the behavior is easy to observe.
 
-## What you'll learn
+## What this demo shows
 
 - The difference between **queue-based background jobs** and **time-based scheduling**
 - How Hangfire retries failed jobs (`AutomaticRetry(Attempts = 2)`)
